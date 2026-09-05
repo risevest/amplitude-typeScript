@@ -43,7 +43,7 @@
   integrity sha512-IpncCNTZZ6VoGe4fNwTTZtpi+ZNm3mtsocdbCHtIwmKg2wmOF2E09CAwvyF7mK5aRlMIrSAKQyR3GwraATghSw==
 
 "@amplitude/plugin-session-replay-react-native@file:..":
-  version "0.3.0"
+  version "0.4.10"
   dependencies:
     "@amplitude/analytics-types" "^1.3.4"
 
